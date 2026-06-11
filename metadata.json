@@ -1,0 +1,6 @@
+{
+  "name": "RobotAI",
+  "description": "AI Code Assistant for analyzing repositories, generating documentation, search-grounded QA with citations, and legacy refactoring suggestions with modern Dark Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
